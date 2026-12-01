@@ -1,12 +1,12 @@
 {
  "schema": 1,
  "meta": {
-  "updated_at": 1796008085,
-  "updated_at_text": "2026-11-30 03:08"
+  "updated_at": 1796120624,
+  "updated_at_text": "2026-12-01 10:23"
  },
  "policies": {
-  "updated_at": 1796008085,
-  "updated_at_text": "2026-11-30 03:08",
+  "updated_at": 1796120624,
+  "updated_at_text": "2026-12-01 10:23",
   "items": [
    {
     "id": "pol1",
@@ -1044,9 +1044,9 @@
   ]
  },
  "prices": {
-  "updated_at": 1796008085,
-  "updated_at_text": "2026-11-30 03:08",
-  "source": "东方财富 + 新浪财经",
+  "updated_at": 1796120624,
+  "updated_at_text": "2026-12-01 10:23",
+  "source": "新浪财经",
   "count": 24,
   "groups": [
    {
@@ -1055,51 +1055,51 @@
      {
       "name": "原油",
       "group": "原油与油品",
-      "code": "scm",
+      "code": "sc0",
       "ex": "上期能源",
-      "price": 591.5,
-      "chg": -1.07,
-      "chg_amt": -6.4,
-      "src": "东方财富"
+      "price": 605.2,
+      "chg": 2.54,
+      "chg_amt": 15.0,
+      "src": "新浪财经"
      },
      {
       "name": "燃料油",
       "group": "原油与油品",
-      "code": "fum",
+      "code": "fu0",
       "ex": "上期所",
-      "price": 4002.0,
-      "chg": 1.7,
-      "chg_amt": 67.0,
-      "src": "东方财富"
-     },
-     {
-      "name": "液化石油气",
-      "group": "原油与油品",
-      "code": "pgm",
-      "ex": "大商所",
-      "price": 5397.0,
-      "chg": -0.46,
-      "chg_amt": -25.0,
-      "src": "东方财富"
-     },
-     {
-      "name": "沥青",
-      "group": "原油与油品",
-      "code": "bum",
-      "ex": "上期所",
-      "price": 4333.0,
-      "chg": -0.53,
-      "chg_amt": -23.0,
-      "src": "东方财富"
+      "price": 4057.0,
+      "chg": 2.09,
+      "chg_amt": 83.0,
+      "src": "新浪财经"
      },
      {
       "name": "低硫燃料油",
       "group": "原油与油品",
       "code": "lu0",
       "ex": "上期能源",
-      "price": 4535.0,
-      "chg": -1.0,
-      "chg_amt": -46.0,
+      "price": 4712.0,
+      "chg": 4.39,
+      "chg_amt": 198.0,
+      "src": "新浪财经"
+     },
+     {
+      "name": "液化石油气",
+      "group": "原油与油品",
+      "code": "pg0",
+      "ex": "大商所",
+      "price": 5720.0,
+      "chg": 5.71,
+      "chg_amt": 309.0,
+      "src": "新浪财经"
+     },
+     {
+      "name": "沥青",
+      "group": "原油与油品",
+      "code": "bu0",
+      "ex": "上期所",
+      "price": 4395.0,
+      "chg": 1.5,
+      "chg_amt": 65.0,
       "src": "新浪财经"
      }
     ]
@@ -1110,52 +1110,52 @@
      {
       "name": "聚乙烯",
       "group": "聚烯烃与氯碱",
-      "code": "lm",
+      "code": "l0",
       "ex": "大商所",
-      "price": 8522.0,
-      "chg": 3.05,
-      "chg_amt": 252.0,
-      "src": "东方财富"
+      "price": 8835.0,
+      "chg": 4.44,
+      "chg_amt": 376.0,
+      "src": "新浪财经"
      },
      {
       "name": "聚丙烯",
       "group": "聚烯烃与氯碱",
-      "code": "ppm",
+      "code": "pp0",
       "ex": "大商所",
-      "price": 8921.0,
-      "chg": 1.23,
-      "chg_amt": 108.0,
-      "src": "东方财富"
+      "price": 9305.0,
+      "chg": 4.72,
+      "chg_amt": 419.0,
+      "src": "新浪财经"
      },
      {
       "name": "PVC",
       "group": "聚烯烃与氯碱",
-      "code": "vm",
+      "code": "v0",
       "ex": "大商所",
-      "price": 5061.0,
-      "chg": 0.24,
-      "chg_amt": 12.0,
-      "src": "东方财富"
+      "price": 5137.0,
+      "chg": 1.46,
+      "chg_amt": 74.0,
+      "src": "新浪财经"
      },
      {
       "name": "苯乙烯",
       "group": "聚烯烃与氯碱",
-      "code": "ebm",
+      "code": "eb0",
       "ex": "大商所",
-      "price": 8444.0,
-      "chg": 0.7,
-      "chg_amt": 59.0,
-      "src": "东方财富"
+      "price": 8637.0,
+      "chg": 2.91,
+      "chg_amt": 244.0,
+      "src": "新浪财经"
      },
      {
       "name": "烧碱",
       "group": "聚烯烃与氯碱",
-      "code": "SHM",
+      "code": "sh0",
       "ex": "郑商所",
-      "price": 1612.0,
-      "chg": 3.2,
-      "chg_amt": 50.0,
-      "src": "东方财富"
+      "price": 1601.0,
+      "chg": -0.25,
+      "chg_amt": -4.0,
+      "src": "新浪财经"
      }
     ]
    },
@@ -1165,52 +1165,52 @@
      {
       "name": "对二甲苯",
       "group": "聚酯产业链",
-      "code": "PXM",
+      "code": "px0",
       "ex": "郑商所",
-      "price": 8252.0,
-      "chg": -1.15,
-      "chg_amt": -96.0,
-      "src": "东方财富"
+      "price": 8348.0,
+      "chg": 1.09,
+      "chg_amt": 90.0,
+      "src": "新浪财经"
      },
      {
       "name": "PTA",
       "group": "聚酯产业链",
-      "code": "TAM",
+      "code": "ta0",
       "ex": "郑商所",
-      "price": 6058.0,
-      "chg": -1.11,
-      "chg_amt": -68.0,
-      "src": "东方财富"
+      "price": 6060.0,
+      "chg": 0.03,
+      "chg_amt": 2.0,
+      "src": "新浪财经"
      },
      {
       "name": "乙二醇",
       "group": "聚酯产业链",
-      "code": "egm",
+      "code": "eg0",
       "ex": "大商所",
-      "price": 5299.0,
-      "chg": 0.21,
-      "chg_amt": 11.0,
-      "src": "东方财富"
+      "price": 5344.0,
+      "chg": 1.27,
+      "chg_amt": 67.0,
+      "src": "新浪财经"
      },
      {
       "name": "短纤",
       "group": "聚酯产业链",
-      "code": "PFM",
+      "code": "pf0",
       "ex": "郑商所",
-      "price": 7904.0,
-      "chg": -0.1,
-      "chg_amt": -8.0,
-      "src": "东方财富"
+      "price": 7894.0,
+      "chg": 0.18,
+      "chg_amt": 14.0,
+      "src": "新浪财经"
      },
      {
       "name": "瓶片",
       "group": "聚酯产业链",
-      "code": "PRM",
+      "code": "pr0",
       "ex": "郑商所",
-      "price": 7788.0,
-      "chg": -0.66,
-      "chg_amt": -52.0,
-      "src": "东方财富"
+      "price": 7876.0,
+      "chg": 1.34,
+      "chg_amt": 104.0,
+      "src": "新浪财经"
      }
     ]
    },
@@ -1220,62 +1220,62 @@
      {
       "name": "甲醇",
       "group": "煤化工与建材",
-      "code": "MAM",
+      "code": "ma0",
       "ex": "郑商所",
-      "price": 3193.0,
-      "chg": 1.2,
-      "chg_amt": 38.0,
-      "src": "东方财富"
+      "price": 3347.0,
+      "chg": 5.28,
+      "chg_amt": 168.0,
+      "src": "新浪财经"
      },
      {
       "name": "尿素",
       "group": "煤化工与建材",
-      "code": "URM",
+      "code": "ur0",
       "ex": "郑商所",
-      "price": 1741.0,
-      "chg": -1.02,
-      "chg_amt": -18.0,
-      "src": "东方财富"
+      "price": 1738.0,
+      "chg": -0.23,
+      "chg_amt": -4.0,
+      "src": "新浪财经"
      },
      {
       "name": "纯碱",
       "group": "煤化工与建材",
-      "code": "SAM",
+      "code": "sa0",
       "ex": "郑商所",
-      "price": 974.0,
-      "chg": 1.99,
-      "chg_amt": 19.0,
-      "src": "东方财富"
+      "price": 988.0,
+      "chg": 1.54,
+      "chg_amt": 15.0,
+      "src": "新浪财经"
      },
      {
       "name": "玻璃",
       "group": "煤化工与建材",
-      "code": "FGM",
+      "code": "fg0",
       "ex": "郑商所",
-      "price": 885.0,
-      "chg": 0.34,
-      "chg_amt": 3.0,
-      "src": "东方财富"
+      "price": 883.0,
+      "chg": -0.67,
+      "chg_amt": -6.0,
+      "src": "新浪财经"
      },
      {
       "name": "焦炭",
       "group": "煤化工与建材",
-      "code": "jm",
+      "code": "j0",
       "ex": "大商所",
-      "price": 2092.5,
-      "chg": 0.53,
-      "chg_amt": 11.0,
-      "src": "东方财富"
+      "price": 2102.5,
+      "chg": 0.62,
+      "chg_amt": 13.0,
+      "src": "新浪财经"
      },
      {
       "name": "焦煤",
       "group": "煤化工与建材",
-      "code": "jmm",
+      "code": "jm0",
       "ex": "大商所",
-      "price": 1504.0,
-      "chg": -0.89,
-      "chg_amt": -13.5,
-      "src": "东方财富"
+      "price": 1532.5,
+      "chg": 1.49,
+      "chg_amt": 22.5,
+      "src": "新浪财经"
      }
     ]
    },
@@ -1285,32 +1285,32 @@
      {
       "name": "天然橡胶",
       "group": "橡胶与纸浆",
-      "code": "rum",
+      "code": "ru0",
       "ex": "上期所",
-      "price": 19055.0,
-      "chg": 1.82,
-      "chg_amt": 340.0,
-      "src": "东方财富"
+      "price": 19110.0,
+      "chg": 0.45,
+      "chg_amt": 85.0,
+      "src": "新浪财经"
      },
      {
       "name": "20号胶",
       "group": "橡胶与纸浆",
-      "code": "nrm",
+      "code": "nr0",
       "ex": "上期能源",
-      "price": 16310.0,
-      "chg": 2.19,
-      "chg_amt": 350.0,
-      "src": "东方财富"
+      "price": 16250.0,
+      "chg": 0.56,
+      "chg_amt": 90.0,
+      "src": "新浪财经"
      },
      {
       "name": "纸浆",
       "group": "橡胶与纸浆",
-      "code": "spm",
+      "code": "sp0",
       "ex": "上期所",
-      "price": 4734.0,
-      "chg": 0.59,
-      "chg_amt": 28.0,
-      "src": "东方财富"
+      "price": 4724.0,
+      "chg": -0.08,
+      "chg_amt": -4.0,
+      "src": "新浪财经"
      }
     ]
    }
